@@ -1,0 +1,14 @@
+# Ignorar el entorno virtual
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+.venv/
+venv/
+
+# Ignorar archivos temporales de audio
+*.mp3
+
+# Ignorar carpetas de caché de Python
+__pycache__/
+*.pyc
